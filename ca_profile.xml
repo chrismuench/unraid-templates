@@ -1,0 +1,7 @@
+<CommunityApplications>
+  <Profile>
+    I build small self-hosted tools for Plex and the *arr apps, starting with Quartermarr: an MCP server that lets your AI assistant request movies and shows in Overseerr or Seerr and manage Plex collections. Questions and bugs go to each app's GitHub issues.
+  </Profile>
+  <Icon>https://github.com/chrismuench.png</Icon>
+  <WebPage>https://github.com/chrismuench</WebPage>
+</CommunityApplications>
